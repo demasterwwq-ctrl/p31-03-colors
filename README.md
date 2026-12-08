@@ -2,18 +2,19 @@
 
 Практика РО 3.1 · Ис-25-27б · 08.12
 
-## Команда
+## Команда №5 нефоры 
 
 | | ФИО | GitHub |
 |---|---|---|
 | Номер команды | | |
-| Студент 1 | | |
+| Студент 1 |Стрелковский Ярослав Б |demasterwwq-ctrl |Ярослав 
 | Студент 2 | | |
 
 Ссылка на файл Figma команды (тот же файл, что в заданиях 1 и 2):
 
 ```
-вставьте ссылку сюда
+https://www.figma.com/design/YZUJ0sfukCPXBsJPmyaubi/Untitled?node-id=0-1&t=yOjgthKmDLclG1Zz-1
+https://www.figma.com/design/48v8GJ9zspV2jtK3WUl33a/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82-%E2%84%963?node-id=3-22&t=P1qPgl0vFwWV36IO-1
 ```
 
 ## Проект команды
